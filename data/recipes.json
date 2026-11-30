@@ -1,16 +1,4 @@
 {
-  "All-Knowing Cone": {
-    "tier": 16,
-    "resources": {
-      "Ether": 49,
-      "Fabric": 181,
-      "Stardust": 13
-    },
-    "components": {
-      "Paramount Gem": 3,
-      "Xzyur Eye": 4
-    }
-  },
   "Avatar of Magic": {
     "tier": 15,
     "resources": {
@@ -45,18 +33,6 @@
     "components": {
       "Heaven's Crest": 3,
       "Star Metal Ingot": 4
-    }
-  },
-  "Blackthorn Scepter": {
-    "tier": 16,
-    "resources": {
-      "Ironwood": 181,
-      "Jewels": 65,
-      "Stardust": 13
-    },
-    "components": {
-      "Alien Bulb": 4,
-      "Hybridized Vine": 4
     }
   },
   "Bubbling Cauldron": {
@@ -95,53 +71,6 @@
       "Xzyur Eye": 4
     }
   },
-  "Crushtacean Pincers": {
-    "tier": 15,
-    "resources": {
-      "Essence": 11,
-      "Iron": 525,
-      "Steel": 182
-    },
-    "components": {
-      "Ancient Amber": 5,
-      "Demigod Pinion": 4
-    }
-  },
-  "Darkensmog": {
-    "tier": 15,
-    "resources": {
-      "Essence": 10,
-      "Jewels": 60,
-      "Steel": 165
-    },
-    "components": {
-      "Ancient Amber": 3,
-      "Star Metal Ingot": 4
-    }
-  },
-  "Divine Contained": {
-    "tier": 14,
-    "resources": {
-      "Essence": 6,
-      "Herbs": 465,
-      "Jewels": 57
-    },
-    "components": {
-      "Divine Spark": 6
-    }
-  },
-  "Eclipsed Wand": {
-    "tier": 15,
-    "resources": {
-      "Essence": 11,
-      "Jewels": 62,
-      "Wood": 485
-    },
-    "components": {
-      "Full Moon Crystal": 5,
-      "Mysterious Fossil": 1
-    }
-  },
   "Elephant Amulet": {
     "tier": 15,
     "resources": {
@@ -178,30 +107,6 @@
       "Elder Wood": 3
     }
   },
-  "Facechanger": {
-    "tier": 15,
-    "resources": {
-      "Essence": 12,
-      "Fabric": 176,
-      "Leather": 493
-    },
-    "components": {
-      "Dinosaur Leather": 4,
-      "Full Moon Crystal": 3
-    }
-  },
-  "Fell Spectator": {
-    "tier": 16,
-    "resources": {
-      "Ether": 65,
-      "Iron": 375,
-      "Stardust": 13
-    },
-    "components": {
-      "Wing Nexus": 4,
-      "Xzyur Claw": 3
-    }
-  },
   "Fragment of Apocal": {
     "tier": 16,
     "resources": {
@@ -212,18 +117,6 @@
     "components": {
       "Wing Nexus": 4,
       "Xzyur Eye": 4
-    }
-  },
-  "Gemmed Footpaws": {
-    "tier": 16,
-    "resources": {
-      "Fabric": 181,
-      "Leather": 500,
-      "Stardust": 13
-    },
-    "components": {
-      "Wing Nexus": 3,
-      "Xzyur Claw": 4
     }
   },
   "Ghost Trap": {
@@ -238,16 +131,16 @@
       "Mysterious Fossil": 3
     }
   },
-  "Hermes' Hat": {
+  "Kappa Cup": {
     "tier": 16,
     "resources": {
-      "Fabric": 181,
-      "Leather": 500,
+      "Jewels": 65,
+      "Oils": 181,
       "Stardust": 13
     },
     "components": {
-      "Alien Bulb": 5,
-      "Wing Nexus": 3
+      "Alien Bulb": 4,
+      "Hybridized Vine": 3
     }
   },
   "Kiku-Ichimonji": {
@@ -262,30 +155,6 @@
       "Rusted Katana": 1
     }
   },
-  "Krampus Cookies": {
-    "tier": 15,
-    "resources": {
-      "Essence": 11,
-      "Herbs": 485,
-      "Oils": 171
-    },
-    "components": {
-      "Man-goroots": 4,
-      "Mysterious Fossil": 3
-    }
-  },
-  "Lilu's Secret Hat": {
-    "tier": 14,
-    "resources": {
-      "Essence": 9,
-      "Fabric": 150,
-      "Jewels": 60
-    },
-    "components": {
-      "Divine Spark": 4,
-      "Sigil of True Spark": 1
-    }
-  },
   "Malady's Robe": {
     "tier": 15,
     "resources": {
@@ -295,30 +164,6 @@
     },
     "components": {
       "Dinosaur Leather": 4,
-      "Full Moon Crystal": 4
-    }
-  },
-  "Mantle of Splendor": {
-    "tier": 16,
-    "resources": {
-      "Fabric": 199,
-      "Leather": 550,
-      "Stardust": 13
-    },
-    "components": {
-      "Alien Bulb": 4,
-      "Paramount Gem": 3
-    }
-  },
-  "Obsidian Lava Cake": {
-    "tier": 15,
-    "resources": {
-      "Essence": 11,
-      "Herbs": 485,
-      "Oils": 171
-    },
-    "components": {
-      "Ancient Amber": 3,
       "Full Moon Crystal": 4
     }
   },
@@ -358,18 +203,6 @@
       "Xzyur Eye": 3
     }
   },
-  "Pure Heart Gloves": {
-    "tier": 13,
-    "resources": {
-      "Essence": 5,
-      "Ether": 40,
-      "Fabric": 139
-    },
-    "components": {
-      "Astral Fabric": 3,
-      "Thread of Fate": 5
-    }
-  },
   "Pyroclastic Crown": {
     "tier": 15,
     "resources": {
@@ -380,18 +213,6 @@
     "components": {
       "Ancient Amber": 4,
       "Blaze Element": 2
-    }
-  },
-  "Ring of Midas": {
-    "tier": 15,
-    "resources": {
-      "Ether": 63,
-      "Iron": 493,
-      "Steel": 176
-    },
-    "components": {
-      "Ancient Amber": 3,
-      "Platinum Bangles": 5
     }
   },
   "Rock Stompers": {
@@ -416,18 +237,6 @@
     "components": {
       "Dinosaur Leather": 3,
       "Star Metal Ingot": 3
-    }
-  },
-  "Slathered Slippers": {
-    "tier": 15,
-    "resources": {
-      "Essence": 12,
-      "Fabric": 176,
-      "Leather": 493
-    },
-    "components": {
-      "Dinosaur Leather": 4,
-      "Kingtoplasm": 3
     }
   },
   "Teddy Bear Feet": {
@@ -464,30 +273,6 @@
     "components": {
       "Divine Spark": 4,
       "Man-goroots": 4
-    }
-  },
-  "Titan Admiral Boots": {
-    "tier": 15,
-    "resources": {
-      "Essence": 11,
-      "Ether": 46,
-      "Fabric": 165
-    },
-    "components": {
-      "Divine Spark": 4,
-      "Marble Pillar": 3
-    }
-  },
-  "Titan Admiral Gloves": {
-    "tier": 15,
-    "resources": {
-      "Essence": 11,
-      "Ether": 52,
-      "Leather": 485
-    },
-    "components": {
-      "Divine Spark": 4,
-      "Star Metal Ingot": 4
     }
   },
   "Titan Gauntlets": {
@@ -536,18 +321,6 @@
     "components": {
       "Alien Bulb": 4,
       "Kingtoplasm": 5
-    }
-  },
-  "Wave Abbot Gi": {
-    "tier": 14,
-    "resources": {
-      "Essence": 6,
-      "Fabric": 140,
-      "Jewels": 45
-    },
-    "components": {
-      "Divine Spark": 4,
-      "Sushi": 3
     }
   },
   "Xenotype Forelimbs": {
